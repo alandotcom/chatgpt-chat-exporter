@@ -1,5 +1,8 @@
 # Dependency directories
 node_modules/
+.wxt/
+.output/
+.vite/
 npm-debug.log
 yarn-debug.log
 yarn-error.log
@@ -34,3 +37,5 @@ airtable-ai-agent/
 mcp-ide-playbooks/
 mcp-intelligence/
 test-npm-install/ 
+.npm-cache/
+.pnpm-store/

@@ -58,6 +58,17 @@ This is the safest and most convenient method:
 
 3. Open ChatGPT and click the "Export as Markdown" or "Export as PDF" button that appears in the sidebar.
 
+---
+
+#### Method 3: Chrome Extension (WXT)
+
+This repo can also be built as a Chrome MV3 extension (useful if you prefer a toolbar button instead of a userscript).
+
+1. Install deps: `pnpm install --store-dir .pnpm-store`
+2. Build: `pnpm run build`
+3. Chrome → `chrome://extensions` → enable Developer mode → “Load unpacked” → select `./.output/chrome-mv3`
+4. Open a ChatGPT conversation tab (reload it once after installing), click the extension icon, then “Export Markdown”
+
 ### Google Gemini Conversations
 
 #### Console Method

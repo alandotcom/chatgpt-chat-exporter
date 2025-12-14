@@ -4,7 +4,13 @@
   "description": "*Version: v0.4.0*",
   "main": "exporter-html.js",
   "scripts": {
+    "dev": "wxt",
+    "build": "wxt build -b chrome",
+    "zip": "wxt zip -b chrome",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "wxt": "^0.20.0"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,7 @@
+packages:
+  - '.'
+
+# pnpm v10 blocks dependency lifecycle scripts by default unless explicitly allowed.
+# WXT relies on build-time dependencies (like esbuild) that need their install scripts.
+dangerouslyAllowAllBuilds: true
+
